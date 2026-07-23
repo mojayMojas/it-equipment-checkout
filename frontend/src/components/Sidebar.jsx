@@ -8,7 +8,7 @@ export default function Sidebar() {
   return (
     <aside className="sidebar">
       <div className="sidebar-brand">
-        <span className="login-brand-mark">IT</span>
+        <span className="login-brand-mark">SE</span>
         <span>Checkout</span>
       </div>
 
